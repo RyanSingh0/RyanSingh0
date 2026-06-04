@@ -42,4 +42,4 @@
 📧 **Email:** araj7042@gmail.com
 💼 **LinkedIn:** [aryan-meena-32685415a](https://linkedin.com/in/aryan-meena-32685415a)
 📍 **Boston, MA** — open to any US location + remote
-🇺🇸 **OPT authorized** (STEM, 3 years — no sponsorship required immediately)
+🇺🇸 **Authorized to work in the US** (F-1 STEM OPT)
