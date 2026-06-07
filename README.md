@@ -3,7 +3,7 @@
 🎓 **MS Applied Data Analytics** — Boston University (GPA 3.75/4.0, May 2026)
 🔬 **Research Assistant** — Quantitative FX & DXY Trading Strategies · Prof. Eugene Pinsky, BU
 📰 **Traders Magazine (est. 1982)** — Short paper accepted, 2026
-🏆 **MedAI Hackathon 2025 — 3rd Place** · Brain Amyloid Detection for Alzheimer's
+🏆 **MedAI Hackathon 2026 — 3rd Place** · Amyloid PET Centiloid Prediction
 📄 **3 Publications** — Traders Magazine · IEEE IATMSI · Springer ICADIE
 🎓 **Teaching Assistant** — Advanced Machine Learning & Data Science with Python, BU
 🛰️ **ML Research Intern** — Indian Space Research Organisation (ISRO)
@@ -20,15 +20,15 @@
 
 | Project | What it does | Key Result | Stack |
 |---------|-------------|-----------|-------|
-| [DXY FX Strategies](https://github.com/RyanSingh0/dxy-fx-strategies) | 24 intraday trading strategies · 15yr backtest · Traders Magazine | +219% vs +22% B&H · Sharpe 1.06 | Python · pandas |
+| [DXY FX Strategies](https://github.com/RyanSingh0/dxy-fx-strategies) | Intraday + momentum strategies · 2 notebooks · 15yr backtest · Traders Magazine | Intraday best: +219% vs +22% B&H · Sharpe 1.06 | Python · yfinance · pandas |
 | [WikiFlow](https://github.com/RyanSingh0/wikiflow) | Editor dropout prediction · 1.16M editors · 25 GB on GCP | AUC 0.909 (Keras DNN) | PySpark · GCP · Keras |
 | [Drowsiness Detection](https://github.com/RyanSingh0/drowsiness-detection) | 4-stage CV pipeline · RetinaFace + ResNet-18 + RF | AUC 0.964 · F1 0.923 | PyTorch · OpenCV |
-| [MedAI Amyloid](https://github.com/RyanSingh0/medai-amyloid) | Brain amyloid detection · 🏆 Hackathon 3rd Place | CNN + Transfer Learning | PyTorch |
-| [Hospital Readmission](https://github.com/RyanSingh0/hospital-readmission) | 30k patient records · $41M projected savings | RF + SHAP + SMOTE | scikit-learn |
+| [MedAI Amyloid](https://github.com/RyanSingh0/medai-amyloid) | Amyloid PET Centiloid prediction · 🏆 Hackathon 3rd Place | 3D CNN + FiLM (MedicalNet ResNet-34) | PyTorch |
+| [Hospital Readmission](https://github.com/RyanSingh0/hospital-readmission) | 30k patient records · $1.77M projected savings/hospital | RF + SHAP + SMOTE | scikit-learn |
 | [Learning Difficulty](https://github.com/RyanSingh0/nhis-learning-difficulty) | 36 models · 9 algorithms · NHIS 2024 | XGBoost best | R · caret |
 | [Jet Engine RUL](https://github.com/RyanSingh0/jet-engine-rul) | NASA C-MAPSS predictive maintenance | AUC 0.945 · R²=0.50 | R · Python |
-| [MBTA Community](https://github.com/RyanSingh0/mbta-community-detection) | Boston subway graph analytics | Modularity 0.81 | Python · NetworkX |
-| [V2X Network](https://github.com/RyanSingh0/v2x-network-analysis) | Wireless V2X performance analysis | R²=0.869 | R · Python |
+| [MBTA Community](https://github.com/RyanSingh0/mbta-community-detection) | Boston subway graph analytics | Modularity 0.81 | Python · NetworkX · Folium |
+| [V2X Network](https://github.com/RyanSingh0/v2x-network-analysis) | Wireless V2X performance analysis | R²=0.869 | R · ggplot2 |
 
 ---
 
