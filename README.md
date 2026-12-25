@@ -5,7 +5,7 @@
 📄 **WikiFlow** — First-authored paper **accepted at EAI CSECS 2026** (Springer LNICST, Scopus-indexed)
 📰 **Traders Magazine (est. 1982)** — Short paper under review, 2026
 🏆 **MedAI Hackathon 2026 — 3rd of 40+ teams** · Amyloid PET Centiloid Prediction
-📚 **Publications** — 2 published (IEEE IATMSI · Springer ICADIE) · 1 accepted (EAI CSECS 2026) · 1 under review
+📚 **Publications** — 4 published (Risks, MDPI · WikiFlow, Springer LNICST · IEEE IATMSI · Springer ICADIE) · 1 accepted (Commodities, MDPI)
 🎓 **Teaching Assistant** — Advanced Machine Learning & Data Science with Python, BU
 🛰️ **ML Research Intern** — Indian Space Research Organisation (ISRO)
 
